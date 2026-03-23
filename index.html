@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Shoaib</title>
+    <!-- fontawesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- bootstrap script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <!-- inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+        }
+
+        /* font */
+
+        .inter-uniquifier {
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+        }
+
+
+        /* intro */
+        .CTA-button {
+            background-color: #00C8FF;
+            text-decoration: none;
+            color: black;
+            font-size: 18px;
+            padding: 8px 16px;
+            border-radius: 28px;
+            font-weight: 600 !important;
+            transition: all 0.4s;
+        }
+
+        .CTA-button:hover {
+            background-color: white;
+        }
+
+
+        /* headings */
+        .headingg {
+            font-size: 40px;
+            font-weight: 600;
+            color: #00C8FF;
+        }
+
+        /* subheading */
+        .subheadingg {
+            font-size: 32px;
+            font-weight: 600;
+        }
+
+
+        /* projects */
+        .projectss {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .project-card {
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px) saturate(1);
+            -webkit-backdrop-filter: blur(10px) saturate(1);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            height: 430px;
+            width: 300px;
+            overflow: hidden;
+            transition: all 0.4s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-16px);
+        }
+
+        .project-card img {
+            height: 210px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .project-card-text {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .project-card-text h4 {
+            font-size: 22px;
+            color: #00C8FF;
+            font-weight: 600;
+            word-spacing: 4px;
+        }
+
+        .project-card-text p {
+            font-size: 16px;
+            font-weight: 400;
+        }
+
+        .project-card-text div {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card-text div a:nth-child(1) {
+            background-color: #00C8FF;
+            font-size: 16px;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 28px;
+            color: black;
+            text-decoration: none;
+            transition: all 0.4s;
+        }
+
+        .project-card-text div a:nth-child(1):hover {
+            background-color: white;
+        }
+
+        .project-card-text div a:nth-child(2) {
+            background-color: white;
+            font-size: 16px;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 28px;
+            color: black;
+            text-decoration: none;
+            transition: all 0.4s;
+        }
+
+        .project-card-text div a:nth-child(2):hover {
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+
+            .project-card {
+                height: 385px;
+                width: 280px;
+            }
+
+            .project-card img {
+                height: 155px;
+            }
+        }
+
+        /* skilss */
+        .skillss-card {
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px) saturate(1);
+            -webkit-backdrop-filter: blur(10px) saturate(1);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            height: 200px;
+            width: 200px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s ease;
+            /* Smooth transition is key! */
+            cursor: pointer;
+        }
+
+        .skillss-card:hover {
+            transform: translateY(-10px);
+            /* Lifts the card up */
+            background: rgba(255, 255, 255, 0.25);
+            /* Makes the glass brighter */
+            border: 1px solid rgba(0, 200, 255, 0.6);
+            /* Adds a colored glow to the border */
+            box-shadow: 0 12px 40px 0 rgba(0, 200, 255, 0.2);
+            /* Soft colored shadow */
+        }
+
+        .skillss-card h1 {
+            font-size: 32px;
+            font-weight: 600;
+        }
+
+        .skillss-card img {
+            width: 100px;
+        }
+
+        .skillss {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 36px;
+            flex-wrap: wrap;
+        }
+
+        .skillss-design-design-card {
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px) saturate(1);
+            -webkit-backdrop-filter: blur(10px) saturate(1);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            height: 230px;
+            width: 230px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s ease;
+            /* Smooth transition is key! */
+            cursor: pointer;
+        }
+
+        .skillss-design-design-card:hover {
+            transform: translateY(-10px);
+            /* Lifts the card up */
+            background: rgba(255, 255, 255, 0.25);
+            /* Makes the glass brighter */
+            border: 1px solid rgba(0, 200, 255, 0.6);
+            /* Adds a colored glow to the border */
+            box-shadow: 0 12px 40px 0 rgba(0, 200, 255, 0.2);
+            /* Soft colored shadow */
+        }
+
+        .skillss-design-design-card h1 {
+            font-size: 32px;
+            font-weight: 600;
+        }
+
+        .skillss-design-design-card img {
+            width: 100px;
+        }
+
+        .skillss-design {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 36px;
+            flex-wrap: wrap;
+        }
+
+        /* service  */
+        .servicess-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px) saturate(1);
+            -webkit-backdrop-filter: blur(10px) saturate(1);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            height: 300px;
+            width: 300px;
+            overflow: hidden;
+        }
+
+        .servicess-card h1 {
+            font-size: 24px;
+            font-weight: 600;
+            color: #00C8FF;
+        }
+
+        .servicess-card p {
+            font-size: 16px;
+            font-weight: 400;
+        }
+
+        .servicess-card i {
+            font-size: 40px;
+
+        }
+
+        .servicess {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 34px;
+            flex-wrap: wrap;
+        }
+
+        .contacttt {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 64px;
+            flex-wrap: wrap;
+        }
+
+        .contacttt i {
+            color: #00C8FF;
+            font-size: 54px;
+            transition: all 0.4s;
+        }
+        .contacttt i:hover {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- intro and about -->
+    <section class="container pt-md-5 pt-3 ps-md-3  pe-md-3">
+        <div class="row">
+            <div class="col-md-6 col-12 mb-2 mb-md-0">
+                <div class="p-md-3 p-1 text-md-start text-center">
+                    <h1 class="inter-uniquifier" style="font-size: 48px;font-weight: 700;color: #00C8FF;">Md Shoaib Alam
+                    </h1>
+                    <h1 class="inter-uniquifier" style="font-size: 24px;font-weight: 500;color: #00C8FF;">Frontend Web
+                        Developer</h1>
+                    <h1 class="inter-uniquifier" style="font-size: 24px;font-weight: 500;color: #00C8FF;">& UI/UX
+                        Enthusiast
+                    </h1>
+                    <p class="inter-uniquifier" style="font-size: 16px;font-weight: 400;">Frontend Web Developer
+                        passionate about<br> building responsive, visually appealing,<br> and user-friendly web
+                        interfaces.
+                    </p>
+                    <a href="https://wa.me/919315071779" class="inter-uniquifier CTA-button" target="_blank">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-6 col-12">
+                <div class="p-md-3 p-1 text-md-start text-center">
+                    <h1 class="inter-uniquifier" style="font-size: 32px;font-weight: 600;color: #00C8FF;">About Me</h1>
+                    <p class="inter-uniquifier" style="font-size: 16px;font-weight: 400;">Front-End Web Developer with a
+                        strong design background and a keen eye for user experience. Skilled in creating responsive and
+                        visually appealing interfaces while maintaining performance and clean code structure. Focused on
+                        building intuitive and accessible web experiences that align with modern UI standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- projects -->
+    <h1 class="inter-uniquifier headingg text-center mt-5 mb-5">Projects</h1>
+    <section class="projectss">
+        <div class="project-card">
+            <img src="vestir.jpg" alt="">
+            <div class="project-card-text p-2">
+                <h4 class="inter-uniquifier">Vestir Ecommerce Website</h4>
+                <p class="inter-uniquifier">HTML • CSS • Bootstrap • Javascript</p>
+                <div class="gap-2">
+                    <a href="https://shoaib6l.github.io/Vestir-Ecommerce-website/" class="inter-uniquifier" target="_blank">Live Demo</a>
+                    <a href="https://github.com/shoaib6l/Vestir-Ecommerce-website" class="inter-uniquifier" target="_blank">Github Code</a>
+                </div>
+            </div>
+        </div>
+        <div class="project-card">
+            <img src="pets.jpg" alt="">
+            <div class="project-card-text p-2">
+                <h4 class="inter-uniquifier">Petcare Ecommerce Website</h4>
+                <p class="inter-uniquifier">HTML • CSS • Bootstrap</p>
+                <div class="gap-2">
+                    <a href="https://shoaib6l.github.io/Pet-Website/" class="inter-uniquifier" target="_blank">Live
+                        Demo</a>
+                    <a href="https://github.com/shoaib6l/Pet-Website" class="inter-uniquifier" target="_blank">Github
+                        Code</a>
+                </div>
+            </div>
+        </div>
+        <div class="project-card">
+            <img src="digital marketing.jpg" alt="">
+            <div class="project-card-text p-2">
+                <h4 class="inter-uniquifier">Rankvale Digital Marketing Website</h4>
+                <p class="inter-uniquifier">HTML • CSS • Bootstrap • Javascript</p>
+                <div class="gap-2">
+                    <a href="https://shoaib6l.github.io/Rankvale-Digital-Marketing/" class="inter-uniquifier"
+                        target="_blank">Live Demo</a>
+                    <a href="https://github.com/shoaib6l/Rankvale-Digital-Marketing" class="inter-uniquifier"
+                        target="_blank">Github Code</a>
+                </div>
+            </div>
+        </div>
+        <div class="project-card">
+            <img src="furniture.jpg" alt="">
+            <div class="project-card-text p-2">
+                <h4 class="inter-uniquifier">Everwood Ecommerce Website</h4>
+                <p class="inter-uniquifier">HTML • CSS • Bootstrap • Javascript</p>
+                <div class="gap-2">
+                    <a href="https://shoaib6l.github.io/Everwood-Furniture-website/" class="inter-uniquifier" target="_blank">Live Demo</a>
+                    <a href="https://github.com/shoaib6l/Everwood-Furniture-website" class="inter-uniquifier" target="_blank">Github Code</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- skills -->
+    <h1 class="inter-uniquifier headingg text-center mt-5 mb-3">Skills</h1>
+    <h1 class="inter-uniquifier subheadingg text-center">Frontend Development</h1>
+    <section class="skillss">
+        <div class="skillss-card gap-3">
+            <img src="https://cdn-icons-png.freepik.com/256/174/174854.png?semt=ais_white_label" alt="">
+            <h1 class="inter-uniquifier">HTML5</h1>
+        </div>
+        <div class="skillss-card gap-3">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/CSS3_logo.svg/960px-CSS3_logo.svg.png"
+                alt="">
+            <h1 class="inter-uniquifier">CSS3</h1>
+        </div>
+        <div class="skillss-card gap-3">
+            <img src="https://static.vecteezy.com/system/resources/previews/027/127/463/non_2x/javascript-logo-javascript-icon-transparent-free-png.png"
+                alt="">
+            <h1 class="inter-uniquifier">JavaScript</h1>
+        </div>
+        <div class="skillss-card gap-3">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bootstrap_logo.svg/330px-Bootstrap_logo.svg.png"
+                alt="">
+            <h1 class="inter-uniquifier">Bootstrap</h1>
+        </div>
+    </section>
+    <h1 class="inter-uniquifier subheadingg text-center mt-4 mb-4">Design</h1>
+    <section class="skillss-design">
+        <div class="skillss-design-design-card gap-3">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Adobe_Photoshop_CC_2026_icon.svg/1280px-Adobe_Photoshop_CC_2026_icon.svg.png"
+                alt="">
+            <h1 class="inter-uniquifier text-center">Adobe Photoshop</h1>
+        </div>
+        <div class="skillss-design-design-card gap-3">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Adobe_Illustrator_CC_icon.svg/250px-Adobe_Illustrator_CC_icon.svg.png"
+                alt="">
+            <h1 class="inter-uniquifier text-center">Adobe Illustrator</h1>
+        </div>
+        <div class="skillss-design-design-card gap-3">
+            <img src="https://s3-alpha.figma.com/hub/file/1481185752/fa4cd070-6a79-4e1b-b079-8b9b76408595-cover.png"
+                alt="">
+            <h1 class="inter-uniquifier text-center">Figma</h1>
+        </div>
+    </section>
+
+    <!-- service -->
+    <h1 class="inter-uniquifier headingg text-center mt-5 mb-5">Services</h1>
+    <section class="servicess">
+        <div class="servicess-card p-3">
+            <i class="fa-solid fa-laptop-code mb-2"></i>
+            <h1 class="inter-uniquifier text-center">Landing Page Development</h1>
+            <p class="inter-uniquifier text-center">I create clean and responsive landing pages designed to effectively
+                showcase products, services, or
+                businesses while maintaining modern UI and fast performance.</p>
+
+        </div>
+        <div class="servicess-card p-3">
+            <i class="fa-solid fa-mobile-screen-button mb-2"></i>
+            <h1 class="inter-uniquifier text-center">Responsive Web Design</h1>
+            <p class="inter-uniquifier text-center">I build websites that adapt seamlessly across desktops, tablets, and
+                mobile devices, ensuring a consistent and user-friendly experience on every screen.</p>
+
+        </div>
+        <div class="servicess-card p-3">
+            <i class="fa-solid fa-code mb-2"></i>
+            <h1 class="inter-uniquifier text-center">UI Implementation</h1>
+            <p class="inter-uniquifier text-center">I transform design concepts into responsive and pixel-perfect web
+                interfaces using HTML, CSS, and modern layout techniques.</p>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <h1 class="inter-uniquifier headingg text-center mt-5 mb-5">Contact</h1>
+    <div class="p-4 contacttt">
+        <a href="https://github.com/shoaib6l" target="_blank"><i class="fa-brands fa-github"></i></a>
+
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mdshoaib6482@gmail.com" target="_blank"><i
+                class="fa-regular fa-envelope"></i></a>
+        <a href="https://wa.me/919315071779" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+
+    </div>
+
+    <!-- footer -->
+    <p class="inter-uniquifier text-center p-3" style="font-size: 16px;font-weight: 400;color: #00C8FF;">© 2026 Md Shoaib Alam
+        Frontend Web Developer</p>
+</body>
+
+</html>
